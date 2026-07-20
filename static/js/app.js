@@ -1,0 +1,2 @@
+document.querySelectorAll('canvas').forEach((canvas)=>{new Chart(canvas,{type:canvas.id==='resultChart'?'doughnut':'line',data:{labels:['Mon','Tue','Wed','Thu','Fri'],datasets:[{label:'Score %',data:[55,68,72,81,90],borderColor:'#4f46e5',backgroundColor:['#2563eb','#e5e7eb'],tension:.35}]},options:{responsive:true,plugins:{legend:{display:true}}}})});
+setTimeout(()=>document.querySelectorAll('.toast').forEach(t=>t.remove()),4000);

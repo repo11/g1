@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<div class="container py-5"><form method="post" class="card p-4">{% csrf_token %}<h2>Edit Profile</h2>{{ form.as_p }}<button class="btn btn-gradient">Save</button></form></div>{% endblock %}
