@@ -11,4 +11,4 @@ python manage.py createsuperuser
 python manage.py runserver
 ```
 
-No JWT, token authentication, REST API, or separate frontend is used.
+
